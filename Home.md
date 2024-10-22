@@ -2,4 +2,4 @@ Bienvenidos a la wiki certificada de CertiWeb
 
 CertiWeb. 
 
-Es un proyecto basado en las web 3.0 en conjunto con sus tecnologías. 
+Es un proyecto basado en las web 3.0. Consiste en la implementación de NFC en certificados, títulos, credenciales y demás documentos que puedan validarse a través de una NFC. 
