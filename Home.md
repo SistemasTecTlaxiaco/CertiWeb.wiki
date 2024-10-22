@@ -1,1 +1,1 @@
-Welcome to the CertiWeb wiki!
+Bienvenidos a la wiki certificada de CertiWeb
