@@ -1,4 +1,5 @@
-| **ID**     | **Descripción**                                                                 | **Estabilidad** | **Comentarios** |
-|------------|---------------------------------------------------------------------------------|-----------------|-----------------|
-| **OBJ-01** | Gestionar NFC en las certificaciones y títulos universitarios | alta            | ninguno          |
-| **OBJ-02** | Gestionar las cintas y películas.                                               |                 |                 |
+
+# OBJ–01 Gestionar las cintas y películas
+|  ID     | **Nombre del Objetivo**                        | **Descripción**                                                                 | **Estabilidad**  | **Comentarios** |
+|------------|------------------------------------------------|---------------------------------------------------------------------------------|-----------------|-----------------|
+| OBJ-01    | Gestionar las cintas y películas               | El sistema deberá gestionar las cintas y películas disponibles en el vídeo club: adquisiciones, retiradas, disponibilidad, etc. | alta            | ninguno         |
