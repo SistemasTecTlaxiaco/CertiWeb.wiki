@@ -2,8 +2,8 @@
 
 | **Número**  | **Descripción**                                | **Página** |
 |-------------|------------------------------------------------|------------|
-| Tabla 1     | Objetivos del Sistema                          | Pag. 9     |
-| Tabla 3     | Requisitos funcionales del sistema             | Pag. 12    |
+| Tabla 1     | Objetivos del Sistema                          | Pag. 7    |
+| Tabla 3     | Requisitos funcionales del sistema             | Pag. 9    |
 | Tabla 4     | Requisitos no funcionales                       | Pag. 16    |
 | Tabla 5     | Definición de actores                          | Pag. 14    |
 | Tabla 6     | Casos de uso del sistema                       | Pag. 15    |
