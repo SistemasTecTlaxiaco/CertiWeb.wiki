@@ -1,0 +1,1 @@
+Esta sección detalla los requisitos del sistema para la validación de las certificaciones de los distintos documentos con validez oficial en las instituciones educativas. Por comodidad se detallaran en diferentes secciones. 
