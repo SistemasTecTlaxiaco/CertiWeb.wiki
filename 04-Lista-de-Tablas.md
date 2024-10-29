@@ -6,6 +6,6 @@
 | Tabla 3     | Requisitos de almacenamiento de información             | Pag. 10    |
 | Tabla 4     | Requisitos  funcionales                       | Pag. 11  |
 | Tabla 5     | Definición de actores                          | Pag. 12    |
-| Tabla 6     | Casos de uso del sistema                       | Pag. 15    |
-| Tabla 7     | Requisitos no funcionales                       | Pag. 16    |
-| Tabla 8     | Matriz de rastreabilidad de objetivos/requisitos| Pag. 17    |
+| Tabla 6     | Casos de uso del sistema                       | Pag. 14   |
+| Tabla 7     | Requisitos no funcionales                       | Pag. 15    |
+| Tabla 8     | Matriz de rastreabilidad de objetivos/requisitos| Pag. 16    |
