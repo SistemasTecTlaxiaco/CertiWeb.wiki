@@ -27,3 +27,9 @@
 | **Comentarios** | ninguno                                |
 
 
+| **ID**     | **OBJ-05 **                             |
+|------------|----------------------------------------|
+| **Nombre del Objetivo** | Generar informes y análisis |
+| **Descripción** | Ofrecer herramientas para la generación de informes detallados sobre las validaciones, permitiendo análisis para la mejora continua de procesos.    |
+| **Estabilidad** | Media                                  |
+| **Comentarios** | ninguno    
