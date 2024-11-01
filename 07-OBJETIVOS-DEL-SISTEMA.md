@@ -7,22 +7,23 @@
                                
 | **ID**     | **OBJ-02**                             |
 |------------|----------------------------------------|
-| **Nombre del Objetivo** | Ofrecer una interfaz intuitiva       |
-| **Descripción** | Proporcionar una experiencia de usuario amigables, asegurando que personas de diferentes niveles técnicos puedan utilizar la plataforma sin mayor complicaciones . |
+| **Nombre del Objetivo** | Asegurar la autenticidad de documentos  |
+| **Descripción** | Gestionar controles de verificaciones que garanticen que los documentos educativos sean auténticos y no manipulados.  . |
 | **Estabilidad** | alta                                   |
 | **Comentarios** | ninguno                                |
 
 | **ID**     | **OBJ-03**                             |
 |------------|----------------------------------------|
-| **Nombre del Objetivo** | Facilitar  la carga de documentos      |
-| **Descripción** | Permitir a los usuarios subir los documentos académicos en distintos formatos . |
+| **Nombre del Objetivo** | Registrar y dar seguimiento de las validaciones     |
+| **Descripción** | Generara un historial accesible de todas las validaciones realizadas para facilitar auditorias y controles internos.  . |
 | **Estabilidad** | alta                                   |
 | **Comentarios** | ninguno                                |
 
 | **ID**     | **OBJ-04 **                             |
 |------------|----------------------------------------|
-| **Nombre del Objetivo** | Integrarse con Sistemas de Gestión Académica     |
-| **Descripción** | Facilitar la conexión con las distintas de base de datos instituciones educativas para optimizar el proceso de validación de documentos. |
+| **Nombre del Objetivo** | Cumplimiento de normativas    |
+| **Descripción** | Asegurar que el sistema se adhiere a las regulaciones y normativas vigentes en materia de educación y protección de datos.  |
 | **Estabilidad** | alta                                   |
 | **Comentarios** | ninguno                                |
+
 
