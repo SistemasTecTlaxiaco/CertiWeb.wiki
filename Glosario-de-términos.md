@@ -1,5 +1,7 @@
-Actores: Personas u otro sistemas que interactúan cuyos requisitos se están describiendo. 
-RFI: requisitos de información 
-RNF: requisitos no funcionales 
-OBJ: Objetivos 
-RF: requisitos Funcionales 
+| Termino | Descripción                                                                                             |
+|------|---------------------------------------------------------------------------------------------------------|
+| **Actores** | Personas u otros sistemas que interactúan cuyos requisitos se están describiendo.                  |
+| **RFI**     | Requisitos de información.                                                                       |
+| **RNF**     | Requisitos no funcionales.                                                                       |
+| **OBJ**     | Objetivos.                                                                                       |
+| **RF**      | Requisitos funcionales.                                                                          |
