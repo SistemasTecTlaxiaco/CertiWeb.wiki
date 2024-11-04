@@ -1,1 +1,1 @@
-hola
+Actores: Personas u otro sistemas que interactúan cuyos requisitos se están describiendo. 
