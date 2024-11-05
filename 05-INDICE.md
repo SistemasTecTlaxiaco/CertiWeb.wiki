@@ -6,7 +6,7 @@
 | 0.2 Lista de cambios                                  | 2          |
 | 0.3 Lista de figuras y tablas                                | 4          |
 | 0.4 Lista de tablas                                   | 5          |
-| 0.5 Índice                                           | 3          |
+| 0.5 Introducción                                        | 6          |
 | 06. Participantes en el proyecto                       | 7          
 | 07. Objetivos del sistema                              |8       |
 | 08. Catálogo de requisitos del sistema                 | 8         |
