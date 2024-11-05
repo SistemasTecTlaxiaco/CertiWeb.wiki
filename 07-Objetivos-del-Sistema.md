@@ -19,17 +19,18 @@
 | **Estabilidad** | alta                                   |
 | **Comentarios** | ninguno                                |
 
+                              
+
 | **ID**     | **OBJ-04 **                             |
-|------------|----------------------------------------|
-| **Nombre del Objetivo** | Cumplimiento de normativas    |
-| **Descripción** | Asegurar que el sistema se adhiere a las regulaciones y normativas vigentes en materia de educación y protección de datos.  |
-| **Estabilidad** | alta                                   |
-| **Comentarios** | ninguno                                |
-
-
-| **ID**     | **OBJ-05 **                             |
 |------------|----------------------------------------|
 | **Nombre del Objetivo** | Generar informes y análisis |
 | **Descripción** | Ofrecer herramientas para la generación de informes detallados sobre las validaciones, permitiendo análisis para la mejora continua de procesos.    |
+| **Estabilidad** | Media                                  |
+| **Comentarios** | ninguno    
+
+| **ID**     | **OBJ-05 **                             |
+|------------|----------------------------------------|
+| **Nombre del Objetivo** | Gestionar el historial de las validaciones de documentos  |
+| **Descripción** | enfocado em el seguimiento y registro de todas las validaciones realizadas, siendo crucial para las validaciones y certificaciones de los documentos.    |
 | **Estabilidad** | Media                                  |
 | **Comentarios** | ninguno    
