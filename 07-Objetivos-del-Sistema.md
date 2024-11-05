@@ -1,21 +1,21 @@
 | **ID**     | **OBJ-01**                             |
 |------------|----------------------------------------|
-| **Nombre del Objetivo** | Gestionar la validación de Documentos oficiales      |
-| **Descripción** | El sistema debe permitir la gestión de de la validación de documentos académicos, el cual incluye registro y consultas . |
+| **Nombre del Objetivo** | Gestionar los documentos    |
+| **Descripción** | Gestiona los tipos de documentos académicos ingresados  . |
 | **Estabilidad** | alta                                   |
 | **Comentarios** | ninguno 
                                
 | **ID**     | **OBJ-02**                             |
 |------------|----------------------------------------|
-| **Nombre del Objetivo** | Asegurar la autenticidad de documentos  |
-| **Descripción** | Gestionar controles de verificaciones que garanticen que los documentos educativos sean auténticos y no manipulados.  . |
+| **Nombre del Objetivo** | Gestionar las validaciones  de Documentos  |
+| **Descripción** | Gestionar la validación de la autenticidad de los documentos académicos, asegurando que sean legítimos y cumplan con los estándares requeridos. |
 | **Estabilidad** | alta                                   |
 | **Comentarios** | ninguno                                |
 
 | **ID**     | **OBJ-03**                             |
 |------------|----------------------------------------|
-| **Nombre del Objetivo** | Registrar y dar seguimiento de las validaciones     |
-| **Descripción** | Generara un historial accesible de todas las validaciones realizadas para facilitar auditorias y controles internos.  . |
+| **Nombre del Objetivo** | Gestionar los Usuarios del sistema     |
+| **Descripción** |Gestión de los perfiles de los usuarios del sistemas, como estudiantes, administradores, y docentes, que interactúan con los documentos académicos  |
 | **Estabilidad** | alta                                   |
 | **Comentarios** | ninguno                                |
 
