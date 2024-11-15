@@ -34,3 +34,10 @@
 | **Descripción** | enfocado em el seguimiento y registro de todas las validaciones realizadas, siendo crucial para las validaciones y certificaciones de los documentos.    |
 | **Estabilidad** | Media                                  |
 | **Comentarios** | ninguno    
+
+| **ID**     | OBJ-06                           |
+|------------|----------------------------------------|
+| **Nombre del Objetivo** | Gestionar Instituciones Educativas  |
+| **Descripción** | Gestión de los perfiles de las instituciones del sistema, como administradores que interactúan con los documentos académicos expedidos hacia los usurios  |
+| **Estabilidad** | Media                                  |
+| **Comentarios** | ninguno    
