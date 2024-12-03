@@ -16,12 +16,9 @@ Este documento cubre los elementos clave del sistema de CertiWeb, incluyendo el 
 ## **1.3 Audiencia :** 
 
  El sistema CertiWeb, esta dirigido a publico un publico en general, desde usuarios interesados en la arquitectura del Sistema hasta profesionales en las respectivas areas. 
-## Diagrama de Clase
-
 
 **Diagrama de clases UML.**
 
-Aquí puedes incluir un diagrama de clases UML que muestre las clases del sistema, sus atributos y métodos, y las relaciones entre ellas.
 
 ## Diagrama de Secuencia
 
