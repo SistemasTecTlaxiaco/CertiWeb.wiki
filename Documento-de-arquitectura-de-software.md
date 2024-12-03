@@ -11,8 +11,13 @@ Este documento proporciona la arquitectura del sistemas CertiWeb, mostrando la i
 
 ## **1.2 Alcance:**
  
-Este documento cubre los elementos clave del sistema de CertiWeb, incluyendo el diagrama de clase, el diagrama de secuencias y el diagrama de Componentes. Estos estan centraos 
+Este documento cubre los elementos clave del sistema de CertiWeb, incluyendo el diagrama de clase, el diagrama de secuencias y el diagrama de Componentes. Estos están centrados en la iteración con la blockchain y con tecnologías de la web 3.0. 
+
+## **1.3 Audiencia :** 
+
+ El sistema CertiWeb, esta dirigido a publico un publico en general, desde usuarios interesados en la arquitectura del Sistema hasta profesionales en las respectivas areas. 
 ## Diagrama de Clase
+
 
 **Diagrama de clases UML.**
 
