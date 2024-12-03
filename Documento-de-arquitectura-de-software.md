@@ -35,6 +35,7 @@ CertiWeb utiliza una arquitectura descentralizada que interactúa con una wallet
 
 ## **4 Diagrama de Secuencia  :**
 
+![Diagrama de Secuencia](https://private-user-images.githubusercontent.com/112439930/392140458-92034818-fcda-444a-8a3f-e612c1586ac3.jpeg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzMyNjA4ODAsIm5iZiI6MTczMzI2MDU4MCwicGF0aCI6Ii8xMTI0Mzk5MzAvMzkyMTQwNDU4LTkyMDM0ODE4LWZjZGEtNDQ0YS04YTNmLWU2MTJjMTU4NmFjMy5qcGVnP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MTIwMyUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDEyMDNUMjExNjIwWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9Y2UyMjk3YTZjMTQ4NTcxMDJjYmQwMTU4NGUwOWU4MWYxNWQ1NTcxOGJkOTllYTEyM2JkNTY1ZmI1ODYxOWE5OCZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.o7SKSGcfhD5wSoDBJwi8dVn-uzJtvK--xkEC-nPlVKI)
 
 ## Diagrama de Componente
 
@@ -42,27 +43,10 @@ CertiWeb utiliza una arquitectura descentralizada que interactúa con una wallet
 
 Aquí puedes incluir un diagrama de componentes UML que muestre la estructura del sistema en términos de sus componentes principales, sus interfaces y sus dependencias.
 
-## Consideraciones Técnicas
+## **6 Consideraciones Técnicas :**
 
-**Detalles técnicos importantes.**
 
-Aquí puedes describir las tecnologías y herramientas utilizadas en el desarrollo del sistema, los requisitos de hardware y software, y las consideraciones de seguridad y rendimiento.
-
-## Interfaces Públicas
-
-**Descripción de las interfaces públicas del sistema.**
-
-Aquí puedes describir las interfaces públicas del sistema, incluyendo las APIs, los protocolos de comunicación y los formatos de datos.
-
-## Contratos Inteligentes
-
-**Descripción de los contratos inteligentes utilizados en el sistema.**
-
-Aquí puedes describir los contratos inteligentes utilizados en el sistema, incluyendo su funcionalidad, sus variables y sus métodos.
-
-## Protocolos de Comunicación
-
-**Descripción de los protocolos de comunicación utilizados en el sistema.**
-
-Aquí puedes describir los protocolos de comunicación utilizados en el sistema, incluyendo los protocolos de red, los formatos de mensajes y los mecanismos de seguridad.
+## **6.1 Tecnologías  :**
+## **6.2 Restricciones  :**
+## **7 Interfaces Publicas :**
 
