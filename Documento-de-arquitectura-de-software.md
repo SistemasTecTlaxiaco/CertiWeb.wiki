@@ -17,8 +17,11 @@ Este documento cubre los elementos clave del sistema de CertiWeb, incluyendo el 
 
  El sistema CertiWeb, esta dirigido a publico un publico en general, desde usuarios interesados en la arquitectura del Sistema hasta profesionales en las respectivas areas. 
 
-**Diagrama de clases UML.**
+## **2 Vista General Del Sistema.  :** 
+CertiWeb utiliza una arquitectura descentralizada que interactúa con una wallet para las instituciones con la cual podrán iniciar sesión, 
 
+**Diagrama de clases UML.**
+![Diagrama de clase]()
 
 ## Diagrama de Secuencia
 
