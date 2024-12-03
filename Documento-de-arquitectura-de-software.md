@@ -18,16 +18,23 @@ Este documento cubre los elementos clave del sistema de CertiWeb, incluyendo el 
  El sistema CertiWeb, esta dirigido a publico un publico en general, desde usuarios interesados en la arquitectura del Sistema hasta profesionales en las respectivas areas. 
 
 ## **2 Vista General Del Sistema.  :** 
-CertiWeb utiliza una arquitectura descentralizada que interactúa con una wallet para las instituciones con la cual podrán iniciar sesión, 
 
-**Diagrama de clases UML.**
-![Diagrama de clase]()
 
-## Diagrama de Secuencia
+## **2.1 Descripción General  :** 
+CertiWeb utiliza una arquitectura descentralizada que interactúa con una wallet para las instituciones con la cual podrán iniciar sesión, y realizar transacciones. 
 
-**Diagrama de secuencia UML.**
+## **2.2 Objetivos del diseño :**
+- Transparencia
+- Seguridad: realizada a través de contratos inteligentes 
+- Verificación en conjunto con tecnología NFC 
+  
 
-Aquí puedes incluir un diagrama de secuencia UML que muestre la interacción entre los diferentes objetos del sistema en un escenario específico.
+## **3 Diagrama de Clase  :**
+
+![Diagrama de clase](https://private-user-images.githubusercontent.com/112439930/392136660-ca22ee79-626c-4db2-9923-cf6551c02270.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzMyNjAzNjcsIm5iZiI6MTczMzI2MDA2NywicGF0aCI6Ii8xMTI0Mzk5MzAvMzkyMTM2NjYwLWNhMjJlZTc5LTYyNmMtNGRiMi05OTIzLWNmNjU1MWMwMjI3MC5qcGc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMjAzJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTIwM1QyMTA3NDdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zNDJhZjcyY2JhY2UyOWFmNmE2ODNkMjg5NDQ5Nzg2MmQ2ZjEyM2ZjMmM3ZjdjY2VmYjg3NTM0MTZkZWVkYmI3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.VnX5bcEkxGKFIv9AZjr7k_AWQRrZvDFMSVaxQPrbu14)
+
+## **4 Diagrama de Secuencia  :**
+
 
 ## Diagrama de Componente
 
