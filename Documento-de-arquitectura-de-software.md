@@ -41,8 +41,7 @@ CertiWeb utiliza una arquitectura descentralizada que interactúa con una wallet
 
 **Diagrama de componentes UML.**
 
-Aquí puedes incluir un diagrama de componentes UML que muestre la estructura del sistema en términos de sus componentes principales, sus interfaces y sus dependencias.
-
+![Diagrama de componentes](https://private-user-images.githubusercontent.com/112439930/393334450-116889d2-6017-4c98-8ee2-1c2b3361f64a.jpeg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzM1MDM4MzksIm5iZiI6MTczMzUwMzUzOSwicGF0aCI6Ii8xMTI0Mzk5MzAvMzkzMzM0NDUwLTExNjg4OWQyLTYwMTctNGM5OC04ZWUyLTFjMmIzMzYxZjY0YS5qcGVnP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MTIwNiUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDEyMDZUMTY0NTM5WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9NGU4NWQwNWI2MjVkMmE3NGU1ZjJmZTNmZTJmZDIyOWYwNDJhZmFlM2JkNzJlZjNjZDc5YzJhMmYyYzhiOGU5NSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.X52QPnU0xSUZqUqvAs0b_fUaHEpX9t9jX52hkBFgNCk)
 ## **6 Consideraciones Técnicas :**
 
 ## **6.1 Tecnologías  :**
