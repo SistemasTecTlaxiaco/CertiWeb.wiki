@@ -53,29 +53,29 @@ CertiWeb hará uso de las siguientes tecnologías:
 - Los contratos inteligentes serán desarrollados en Solidity, aprovechando su compatibilidad nativa con Ethereum. Estos contratos manejarán la lógica principal del sistema, como la emisión y verificación de certificados digitales.
 
 - lenguajes: 
--Node.js:   Utilizado para el desarrollo del backend, debido a su alto rendimiento y capacidad para manejar operaciones asíncronas.
--Rust: Empleado para componentes que requieran alta eficiencia y seguridad, especialmente si el sistema necesita integrar soluciones de escalabilidad como zk-SNARKs o rollups.
+- Node.js:   Utilizado para el desarrollo del backend, debido a su alto rendimiento y capacidad para manejar operaciones asíncronas.
+- Rust: Empleado para componentes que requieran alta eficiencia y seguridad, especialmente si el sistema necesita integrar soluciones de escalabilidad como zk-SNARKs o rollups.
 
 ## **6.2 Restricciones  :**
--Limitaciones de gas en Ethereum:
+- Limitaciones de gas en Ethereum:
 Dado que las transacciones en Ethereum tienen costos asociados al gas, será necesario optimizar los contratos inteligentes para minimizar los costos.
 
--Tiempo de confirmación:
+- Tiempo de confirmación:
 El tiempo de confirmación en la blockchain puede afectar la experiencia del usuario en procesos que dependan de la validación de transacciones.
 
--Escalabilidad:
+- Escalabilidad:
 Dependiendo del volumen de usuarios, podría ser necesario integrar soluciones de segunda capa (Layer 2), como Polygon o Arbitrum, para mejorar la escalabilidad y reducir costos.
 
--Cumplimiento regulatorio:
+- Cumplimiento regulatorio:
 La emisión de certificados digitales deberá cumplir con las normativas locales relacionadas con la protección de datos personales (por ejemplo, GDPR o CCPA).
 
 ## **7 Interfaces Publicas :**
 
--Interfaz Web:
+- Interfaz Web:
 Una aplicación web accesible desde navegadores modernos que permita a los usuarios:
 
--Generar certificados.
+- Generar certificados.
 Validar certificados existentes mediante un hash único o dirección en la blockchain.
--Visualizar la información de los certificados en tiempo real.
+- Visualizar la información de los certificados en tiempo real.
 API Pública:
--Autenticación: Mediante tokens NFC 
+- Autenticación: Mediante tokens NFC 
