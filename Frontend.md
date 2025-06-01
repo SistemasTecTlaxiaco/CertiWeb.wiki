@@ -33,3 +33,30 @@ Todo esto se logra gracias al uso de:
 
 - 
 - El propósito no solo es técnico, sino también formativo: aprender a trabajar con tecnologías de frontend moderno y aplicarlas al mundo real de las blockchains públicas.
+
+CREACION DEL FRONTEND
+-
+1.	Creamos el proyecto 
+2.	Le asignamos un nombre al proyecto 
+3.	Seleccionamos el tipo de framework .
+4.	Nos da unos comandos los cuales debemos ejecutar uno por uno. Donde empezamos por direccionar hacia la carpeta.
+5.	Abrimos el proyecto en visual studio
+6.	Instalamos lo que falta para el proyecto en vue.
+7.	Levantamos o empezamos a correr el proyecto que se ha creado aclarando que este proyecto solo muestra lo de vue ya que es la creación apenas.
+
+
+REGISTRO DE ALA BILLETERA
+-
+1.	Primero buscamos la extensión.
+2.	Le damos en añadir al navegador para agregar la extensión a nuestro navegador.
+3.	Nos registramos o bien creamos una nueva billetera.
+4.	Le creamos una contraseña y la confirmamos.
+5.	Activamos la frase de recuperación por si perdemos la  contraseña de la billetera.
+6.	Nos da las palabras semilla y tenemos que guardarlas.
+7.	Y ahora nos pide ingresarlas en orden para verificar que si sabemos cuales son.
+8.	Nos da el mensaje que hemos creado correctamente una cuenta en la billetera.
+9.	Y acá ya tenemos la billetera  sin fondos aun pero en una red que noes la de pruebas.
+10.	Cambiamos la billetera a la red de prueba que es tesnet.
+11.	Nos da cual es nuestra cuenta.
+12.	Le agregamos  fondos a nuestra cuenta en el laboratorio de stellar en la parte de cuenta , cuenta de fondos y agregamos el código que nos dio  en el paso anterior y le damos en obtener lúmenes.
+13.	Y verificamos en la billetera y efectivamente ya tenemos lúmenes de fondos.
