@@ -25,4 +25,11 @@ La interfaz permite a los usuarios:
 -	Estado (por ejemplo: titulado, activo o reprobado)
 -	Enviar transacciones firmadas usando la billetera conectada.
 -	Realizar consultas sobre documentos ya registrados.
+-
+Todo esto se logra gracias al uso de:
+-	@stellar/stellar-sdk para interactuar con la red Stellar.
+-	@stellar/freighter-api para la integración con la billetera Freighter.
+-	Componentes visuales de Bootstrap para una interfaz clara y responsive
 
+- 
+- El propósito no solo es técnico, sino también formativo: aprender a trabajar con tecnologías de frontend moderno y aplicarlas al mundo real de las blockchains públicas.
