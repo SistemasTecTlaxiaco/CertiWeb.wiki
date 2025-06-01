@@ -60,3 +60,9 @@ REGISTRO DE ALA BILLETERA
 11.	Nos da cual es nuestra cuenta.
 12.	Le agregamos  fondos a nuestra cuenta en el laboratorio de stellar en la parte de cuenta , cuenta de fondos y agregamos el código que nos dio  en el paso anterior y le damos en obtener lúmenes.
 13.	Y verificamos en la billetera y efectivamente ya tenemos lúmenes de fondos.
+
+CONEXION CON EL FRONTEND
+-
+1.	Empezamos por la conexión
+2.	Creamos un formulario sobre un card y utilizamos input´s  para ingresar los datos a lo cual se vería de la siguiente manera
+3.	Así que realizamos dos transacciones de prueba.
