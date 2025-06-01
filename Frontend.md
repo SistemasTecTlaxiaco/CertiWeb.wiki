@@ -37,6 +37,7 @@ Todo esto se logra gracias al uso de:
 CREACION DEL FRONTEND
 -
 1.	Creamos el proyecto 
+
 2.	Le asignamos un nombre al proyecto 
 3.	Seleccionamos el tipo de framework .
 4.	Nos da unos comandos los cuales debemos ejecutar uno por uno. Donde empezamos por direccionar hacia la carpeta.
